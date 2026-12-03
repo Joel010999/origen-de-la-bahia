@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://www.origendelabahia.com.ar/sitemap.xml

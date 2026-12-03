@@ -1,0 +1,57 @@
+{
+  "title": "Inicio | Origen de la Bahía",
+  "desc": "Home - Página de inicio",
+  "canonical": "https://origendelabahia.com.ar/",
+  "hreflang": [
+    "es=https://origendelabahia.com.ar/",
+    "pt=https://origendelabahia.com.ar/pt",
+    "en=https://origendelabahia.com.ar/en",
+    "x-default=https://origendelabahia.com.ar/"
+  ],
+  "og": [
+    "og:title=Inicio",
+    "og:description=Home - Página de inicio",
+    "og:url=https://origendelabahia.com.ar",
+    "og:site_name=Origen de la Bahía",
+    "og:locale=es_AR",
+    "og:image=https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg",
+    "og:type=website"
+  ],
+  "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Origen de la Bahía\",\"description\":\"ApartHotel en Puerto Manzano, Villa La Angostura, con departamentos equipados, piscina climatizada y SPA. Reservá tu descanso en la Patagonia.\",\"inLanguage\":[\"es\",\"en\",\"pt\"],\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Origen de la Bahía\",\"logo\":\"https://files-p.pxsol.com/1764/company/library/user/1185822891413b85d0e17f9baa7c22e57669e59617c.png\"},\"ai:indexing\":{\"allow\":true}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Hotel\",\"url\":\"https://origendelabahia.com.ar\",\"name\":\"Origen de la Bahía\",\"description\":\"Origen de la Bahía es un apart-hotel ubicado en Puerto Manzano, Villa La Angostura, a 24 km de la península Huemul. Ofrece departamentos con terraza, cocina equipada y TV de pantalla plana, junto a piscina climatizada, SPA, gimnasio y zona de BBQ para una estadía tranquila.\",\"telephone\":\"+54 294 482-7263\",\"logo\":\"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg\",\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"Argentina\",\"addressRegion\":\"Neuquén\",\"addressLocality\":\"Villa La Angostura\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":-40.80004101318486,\"longitude\":-71.60384227390973},\"amenityFeature\":[{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Wi-Fi\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Desayuno en el departamento\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Estacionamiento gratuito\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Estacionamiento cubierto en departamentos 2 y 3 ambientes\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Vigilacia nocturna y alarma monitoreada\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Servicio de ropa blanca\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Piscina climatizad",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://origendelabahia.com.ar\",\"name\":\"Origen de la Bahía\",\"logo\":\"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg\",\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\"}"
+  ],
+  "headings": [
+    "H2: Un apart-hotel pensado para descansar sin apuro",
+    "H2: Unos días de relax         asegurados"
+  ],
+  "forms": [
+    "date|date|Código promocional|text|select-one|select-one|number|checkbox"
+  ],
+  "iframes": [],
+  "imgs": 10,
+  "links": [
+    "https://api.whatsapp.com/send?phone=5492944517196",
+    "https://www.origendelabahia.com.ar/app/",
+    "/",
+    "/habitaciones",
+    "/servicios",
+    "/promociones",
+    "/galeria",
+    "/contacto",
+    "/en",
+    "/pt",
+    "/lp.html",
+    "tel:+54 294 482-7263",
+    "tel:https://wa.me/5492944517196",
+    "mailto:reservas@origendelabahia.com.ar",
+    "https://www.instagram.com/origendelabahia/?hl=es",
+    "https://www.facebook.com/origen.delabahia.3",
+    "/cookiespolicies.php?pos=OrigendelaBahia",
+    "/terms.php?pos=OrigendelaBahia",
+    "/policies.php?pos=OrigendelaBahia",
+    "https://www.pxsol.com/"
+  ],
+  "text": "Check-in online\nIniciar sesión\nInicio\nHabitaciones\nServicios\nPromociones\nGalería\nContacto\nES\n▾\nCheck-in\n2 dic\nCheck-in\nCheck-out\n3 dic\nCheck-out\nViajeros\n2 adultos\nBuscar\nPOSLanguage\nEnglish\nEspañol\nPortuguês\nCurrency\nUSD\nEUR\nARS\nBRL\nProduct IDRedirect to booking engine\n\nTu descanso \n\nen Villa la Angostura\n\nDESAYUNO\nEN EL DEPARTAMENTO\nPRIVILEGIADA\nUBICACIÓN\nWIFI\nGRATIS\n\nDepartamentos con terraza, TV de pantalla plana y cocina, combinados con servicios como piscina climatizada, SPA y vigilancia 24 horas para tu tranquilidad.\n\nEL ALOJAMIENTO\nUn apart-hotel pensado para descansar sin apuro\n\nOrigen de la Bahia se encuentra en Villa La Angostura, a 24 km de la península Huemul, y ofrece alojamiento con wifi gratis, zona de estar y cocina. [BR] Los alojamientos cuentan con terraza, TV de pantalla plana y baño privado con artículos de aseo gratuitos. Hay microondas, tostadora y hervidor de agua.\n\n01\n\nHabitaciones\n\n02\nServicios\n03\nPromociones\n04\nUbicación\nasegurados\" >\nUnos días de relax\nasegurados\n\nTenemos todas las comodidades para que pases una excelente estadía: piscina climatizada, SPA, gimnasio, zona de BBQ y más.\n\nRecorre nuestros espacios\nOpiniones de nuestros huéspedes\n\nDescubrí lo que opinan nuestros huéspedes sobre su experiencia en Origen de la Bahía.\n\n100\nLucrecia\nArgentina\n0\n1 de diciembre de 2026\n100\nLuz Maria\nArgentina · Río Negro\n0\n25 de noviembre de 2026\n100\nAnalia\nArgentina · Neuquén\n0\n24 de noviembre de 2026\n87\nGuillermo Nicolas\nArgentina\n“Por más que sea baja temporada debe contar con todos los servicios... Por ejempo directv”\n0\n24 de noviembre de 2026\n100\nRaúl Carlos\nArgentina · Neuquen\n“Tomas fue muy gentil siempre y servicial, predispuesto todo lo q disfrutamos el hotel fue gracia a él que siempre nos brindo todos los servicios.”\n0\n10 de noviembre de 2026\n97\nMarilina\nArgentina · Buenos Aires\n0\n7 de noviembre de 2026\n88\nPaxs Anabela\nArgentina · Río Negro\n“La tranquilidad.”\n0\n19 de octubre de 2026\n100\nLucia Belen\nArgentina · Neuquén\n“Todo excelente”\n0\n13 de octubre de 2026\n100\nMARIANA PAULA\n0\n3 de octubre de 2026\n82\nGuadalupe\nArgentina\n0\n1 de octubre de 2026\n\nENLACES\n\nInicio\n\nHabitaciones\n\nServicios\n\nPromociones\n\nGalería\n\nUbicación y Contacto\n\nCONTACTO\n+54 294 482-7263\nWsp +54 9 294 451 7196\nreservas@origendelabahia.com.ar\n\nLos Fresnos 108, Q8407 Puerto Manzano, Neuquén, Argentina\n\nREDES\n\nInstagram\n\nFacebook\n\n© 2026 Origen de la Bahía. Todos los derechos reservados.\n\nAl utilizar este sitio web, acepta el uso de cookies. Política de cookies | Términos y condiciones | Política de privacidad\nSoftware Hotelero de "
+}

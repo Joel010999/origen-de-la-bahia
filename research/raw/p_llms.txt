@@ -1,0 +1,24 @@
+# Origen de la Bahía
+
+> Reservá directo, al mejor precio y sin intermediarios, con disponibilidad y tarifas en tiempo real.
+
+Sitio de reservas directas del hotel (motor EngineBuilderX sobre reservadirecto.com). Los agentes pueden consultar disponibilidad, elegir habitación y tarifa e iniciar el checkout mediante las herramientas WebMCP que expone la página.
+
+## Reservar
+- [Buscar disponibilidad y reservar](https://www.origendelabahia.com.ar/lp.html?pos=OrigendelaBahia): Motor de reservas. Query soportada: checkin y checkout (YYYY-MM-DD), cur (moneda ISO), lng (idioma), pos (punto de venta), ProductID (hotel).
+- [Check-in y cancelación online](https://www.origendelabahia.com.ar/app/): Gestión de la reserva (check-in, cancelaciones y modificaciones).
+
+## Interacción para agentes (WebMCP)
+- La página registra herramientas WebMCP vía navigator.modelContext (API imperativa) y formularios declarativos en el DOM: buscar disponibilidad, seleccionar habitación/tarifa y completar datos del huésped para avanzar el checkout.
+
+## Información legal
+- [Términos y condiciones](https://www.origendelabahia.com.ar/terms.php?pos=OrigendelaBahia)
+- [Política de privacidad](https://www.origendelabahia.com.ar/policies.php?pos=OrigendelaBahia)
+- [Política de cookies](https://www.origendelabahia.com.ar/cookiespolicies.php?pos=OrigendelaBahia)
+
+## Contacto
+- Teléfono: +54 294 451 7196
+- WhatsApp: +54 9 294 451 7196
+- Email: reservas@origendelabahia.com.ar
+- Dirección: Los Fresnos 108, Q8407 Puerto Manzano, Neuquén, Argentina
+- Sitio web: https://www.origendelabahia.com.ar/

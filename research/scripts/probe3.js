@@ -1,0 +1,31 @@
+const { chromium } = require('playwright');
+const fs=require('fs');
+(async () => {
+  const b = await chromium.launch({ channel: 'chrome' });
+  const ctx = await b.newContext({ viewport: { width: 1440, height: 900 }, locale: 'es-AR' });
+  const p = await ctx.newPage();
+  const log=[];
+  p.on('request', r => { if (!/google|doubleclick|_next\/static|_next\/image|fonts\.|cloudflareinsights|\.png|\.jpg|\.webp|\.svg|\.woff/.test(r.url())) log.push('>> '+r.method()+' '+r.url()+(r.postData()?'\n   BODY '+r.postData().slice(0,800):'')); });
+  p.on('response', async r => { if (/SearchID|search|availability|rates|api/i.test(r.url()) && !/google/.test(r.url())) { try { const t = await r.text(); log.push('<< '+r.status()+' '+r.url()+'\n   '+t.slice(0,600).replace(/\s+/g,' ')); } catch {} } });
+  await p.goto('https://www.origendelabahia.com.ar/', { waitUntil: 'networkidle', timeout: 60000 });
+  await p.waitForTimeout(2500);
+  await p.click('button[aria-label="Cerrar popup"]').catch(()=>{});
+  log.push('======== CLICK BUSCAR (promo TESTCODE)');
+  await p.fill('input[placeholder="Código promocional"]', 'TESTCODE');
+  await p.click('button[aria-label="Buscar"]');
+  await p.waitForURL(/lp\.html/, {timeout: 20000});
+  await p.waitForLoadState('networkidle').catch(()=>{});
+  await p.waitForTimeout(6000);
+  await p.screenshot({ path: 'engine_results.png', fullPage: true });
+  log.push('URL '+p.url());
+  const txt = await p.evaluate(() => document.body.innerText.slice(0, 5000));
+  fs.writeFileSync('engine_text.txt', txt);
+  fs.writeFileSync('engine_log.txt', log.join('\n'));
+  // deep link test
+  const p2 = await ctx.newPage();
+  await p2.goto('https://www.origendelabahia.com.ar/lp.html?pos=OrigendelaBahia&checkin=2027-01-15&checkout=2027-01-18&cur=ARS&lng=es&ProductID=3512', { waitUntil: 'networkidle', timeout: 60000 });
+  await p2.waitForTimeout(6000);
+  await p2.screenshot({ path: 'engine_deeplink.png', fullPage: false });
+  fs.writeFileSync('engine_deeplink_text.txt', p2.url()+'\n'+await p2.evaluate(() => document.body.innerText.slice(0, 3000)));
+  await b.close();
+})();

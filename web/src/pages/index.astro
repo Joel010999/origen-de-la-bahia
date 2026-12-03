@@ -1,0 +1,630 @@
+---
+import '../styles/home.css';
+import { hotel } from '../data/hotel.js';
+const h = hotel;
+const nf1 = (n) => n.toLocaleString('es-AR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const slides = [
+  { src: '/img/hero.jpg', alt: 'Vista aérea de Origen de la Bahía junto al lago en Puerto Manzano' },
+  { src: '/img/building.jpg', alt: 'Edificio de departamentos de madera y piedra con jardín' },
+  { src: '/img/aerial_dusk.jpg', alt: 'Vista aérea del complejo rodeado de bosque' },
+];
+const icons = {
+  playa: '<path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5S16 18 18 18s2-1.5 4-1.5"/><path d="M2 22c2 0 2-1.5 4-1.5S8 22 10 22s2-1.5 4-1.5S16 22 18 22s2-1.5 4-1.5"/><path d="M8 13l4-8 4 8"/><path d="M12 5v8"/>',
+  spa: '<path d="M12 21c-4-2-7-5.5-7-9.5C8 12 10.5 14 12 17c1.5-3 4-5 7-5.5 0 4-3 7.5-7 9.5z"/><path d="M12 17c0-4 .5-8 0-12-2 2.5-3 5-3 7.5"/><path d="M12 5c2 2.5 3 5 3 7.5"/>',
+  desayuno: '<path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/>',
+  cocina: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 10h16"/><path d="M8 6.5h.01M12 6.5h.01"/><path d="M9 14h6"/>',
+  auto: '<path d="M5 17h14M5 17v2M19 17v2"/><path d="M3 13l2-6h14l2 6v4H3z"/><path d="M7 13h.01M17 13h.01"/>',
+  staff: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>',
+  wifi: '<path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><path d="M12 20h.01"/>',
+  parrilla: '<path d="M4 10h16a8 8 0 0 1-16 0z"/><path d="M8 18l-2 4M16 18l2 4"/><path d="M9 6c0-1.5 1-1.5 1-3M14 6c0-1.5 1-1.5 1-3"/>',
+};
+const serviceIcons = ['playa', 'spa', 'desayuno', 'cocina', 'auto', 'staff', 'wifi', 'parrilla'];
+const galeria = [
+  { src: '/img/rooms.jpg', cap: 'Departamentos con cama king' },
+  { src: '/img/services.jpg', cap: 'Piscina climatizada' },
+  { src: '/img/lounge.jpg', cap: 'Sala de estar con techo vidriado' },
+  { src: '/img/jacuzzi.jpg', cap: 'Jacuzzi' },
+  { src: '/img/about.jpg', cap: 'Vista al bosque desde el living' },
+  { src: '/img/massage.jpg', cap: 'SPA y masajes' },
+  { src: '/img/reception.jpg', cap: 'Recepción' },
+  { src: '/img/location.jpg', cap: 'Bahía Manzano en invierno' },
+];
+const marquee = [
+  'Mejor tarifa garantizada', 'Reservando directo pagás hasta un 30% menos', 'A 50 m de la playa Bahía Manzano',
+  'Piscina climatizada y SPA', 'Desayuno en el departamento', 'Confirmación inmediata',
+];
+const engineDeep = `${h.motor.url}?pos=${h.motor.pos}&cur=ARS&lng=es&ProductID=${h.motor.productId}`;
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{h.seo.titulo}</title>
+  <meta name="description" content={h.seo.descripcion} />
+  <meta name="theme-color" content="#314874" />
+  <link rel="canonical" href="https://www.origendelabahia.com.ar/" />
+  <link rel="alternate" hreflang="es" href="https://www.origendelabahia.com.ar/" />
+  <link rel="alternate" hreflang="en" href="https://www.origendelabahia.com.ar/en" />
+  <link rel="alternate" hreflang="pt" href="https://www.origendelabahia.com.ar/pt" />
+  <link rel="alternate" hreflang="x-default" href="https://www.origendelabahia.com.ar/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={h.seo.titulo} />
+  <meta property="og:description" content={h.seo.descripcion} />
+  <meta property="og:image" content="https://www.origendelabahia.com.ar/img/hero.jpg" />
+  <meta property="og:locale" content="es_AR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/img/logo.png" />
+  <link rel="preload" as="image" href="/img/hero.jpg" fetchpriority="high" />
+  <!-- Google Tag Manager del hotel (mismo contenedor que la web actual) -->
+  <script is:inline>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+    var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+    f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PRK999B6');
+  </script>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Hotel',
+    name: h.nombre,
+    url: 'https://www.origendelabahia.com.ar',
+    telephone: h.telefono,
+    email: h.email,
+    image: 'https://www.origendelabahia.com.ar/img/hero.jpg',
+    address: { '@type': 'PostalAddress', streetAddress: 'Los Fresnos 108', addressLocality: 'Puerto Manzano', addressRegion: 'Neuquén', postalCode: 'Q8407', addressCountry: 'AR' },
+    geo: { '@type': 'GeoCoordinates', latitude: -40.8002222, longitude: -71.5992234 },
+    aggregateRating: { '@type': 'AggregateRating', ratingValue: h.resenas.promedio, reviewCount: h.resenas.total, bestRating: 10 },
+  })} />
+</head>
+<body>
+  <noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-PRK999B6" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="progress" id="progress"></div>
+
+  <div class="topbar">
+    <div class="wrap">
+      <a href={h.motor.checkin} target="_blank" rel="noopener">Check-in online</a>
+      <div class="topbar-right">
+        <a class="wa-link" href={`https://wa.me/${h.whatsapp}`} target="_blank" rel="noopener">WhatsApp {h.whatsappTexto}</a>
+        <a href={h.motor.login}>Iniciar sesión</a>
+        <span>ES</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label={h.nombre}><img src="/img/logo.png" alt={h.nombre} width="400" height="142" /></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#alojamiento">El alojamiento</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <a class="btn btn-primary" href={engineDeep}>Reservar <span class="arrow">→</span></a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="drawer" id="drawer" aria-label="Menú móvil">
+    <a href="#alojamiento">El alojamiento</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#opiniones">Opiniones</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a class="btn btn-primary" href={engineDeep}>Ver tarifas <span class="arrow">→</span></a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="slides" id="slides">
+      {slides.map((s, i) => (
+        <div class:list={['slide', { active: i === 0 }]}>
+          <img src={s.src} alt={s.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'} />
+        </div>
+      ))}
+    </div>
+    <svg class="hero-mountains" viewBox="0 0 600 260" aria-hidden="true">
+      <path d="M10 200 L120 110 L160 140 L250 40 L300 95 L340 60 L420 150 L470 120 L590 200" />
+      <path d="M250 40 L270 85 L255 110 M340 60 L352 92" />
+      <path class="water" d="M10 225 C 120 205, 220 245, 330 222 S 520 205, 590 225" />
+      <path class="water" d="M60 245 C 170 230, 260 258, 360 242 S 500 232, 560 244" />
+    </svg>
+    <div class="wrap">
+      <div class="hero-content">
+        <span class="hero-eyebrow fade-up" style="--d:.1s">Puerto Manzano · Villa La Angostura</span>
+        <h1>
+          <span class="line"><span style="--i:0">Departamentos con terraza</span></span>
+          <span class="line"><span style="--i:1"><em>a 50 metros</em> del lago</span></span>
+        </h1>
+        <p class="hero-sub fade-up" style="--d:.75s">Piscina climatizada, SPA y desayuno en el departamento. Reservá directo y pagá hasta un 30% menos que en los sitios de reservas.</p>
+        <div class="hero-ctas fade-up" style="--d:.9s">
+          <a class="btn btn-light" href={engineDeep}>Ver tarifas y disponibilidad <span class="arrow">→</span></a>
+          <a class="btn btn-outline" href="#alojamiento">Conocer el complejo</a>
+        </div>
+        <div class="hero-badges fade-up" style="--d:1.05s">
+          <div class="badge">
+            <span class="badge-score" data-count={h.resenas.promedio} data-dec="1">{nf1(h.resenas.promedio)}</span>
+            <small>{h.resenas.etiqueta}<br /><span data-count={h.resenas.total}>{h.resenas.total.toLocaleString('es-AR')}</span> opiniones</small>
+          </div>
+          <div class="badge">
+            <span class="badge-score">1+1</span>
+            <small>{h.promo.nombre}<br />4 noches + 1 de regalo</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots" id="dots">
+      {slides.map((_, i) => <button class:list={[{ active: i === 0 }]} aria-label={`Foto ${i + 1}`}></button>)}
+    </div>
+    <a class="scroll-cue" href="#alojamiento" aria-label="Bajar"></a>
+  </section>
+
+  <!-- BUSCADOR: mismo flujo que la web actual (POST search/insert → /lp.html) -->
+  <div class="booking-wrap">
+    <div class="wrap">
+      <form class="booking" id="booking-form" novalidate>
+        <div class="booking-field">
+          <label for="bf-in">Llegada</label>
+          <input id="bf-in" name="checkin" type="date" required />
+        </div>
+        <div class="booking-field">
+          <label for="bf-out">Salida</label>
+          <input id="bf-out" name="checkout" type="date" required />
+        </div>
+        <div class="booking-field">
+          <label for="bf-adults">Huéspedes</label>
+          <select id="bf-adults" name="adults">
+            {[1, 2, 3, 4, 5].map((n) => <option value={n} selected={n === 2}>{n} adulto{n > 1 ? 's' : ''}</option>)}
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="bf-code">Código promocional</label>
+          <input id="bf-code" name="code" type="text" placeholder="Opcional" />
+        </div>
+        <button class="btn btn-primary" type="submit">Ver tarifas <span class="arrow">→</span></button>
+        <p class="booking-error" id="bf-error" role="alert" hidden></p>
+      </form>
+      <div class="booking-note">
+        <span>Mejor tarifa garantizada</span>
+        <span>Confirmación inmediata</span>
+        <span>Trato directo con el hotel</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      {[...marquee, ...marquee].map((m, i) => <span class:list={[{ script: i % 3 === 0 }]}>{m}</span>)}
+    </div>
+  </div>
+
+  <!-- ALOJAMIENTO -->
+  <section class="section" id="alojamiento">
+    <div class="wrap about">
+      <div class="about-media">
+        <div class="mask reveal-mask"><img src="/img/about.jpg" alt="Living con vista al bosque" loading="lazy" data-parallax="0.06" /></div>
+        <div class="mask reveal-mask about-float" style="--d:.35s"><img src="/img/services.jpg" alt="Piscina climatizada vista desde arriba" loading="lazy" /></div>
+        <div class="about-tag reveal zoom" style="--d:.6s">
+          <strong data-count="50">50</strong>
+          <small>metros a la<br />playa Bahía Manzano</small>
+        </div>
+      </div>
+      <div>
+        <span class="kicker reveal">El alojamiento</span>
+        <h2 class="title reveal" style="--d:.1s">Un apart-hotel pensado para <span class="script">descansar sin apuro</span></h2>
+        <p class="lead reveal" style="--d:.2s">Departamentos con terraza, TV de pantalla plana y cocina equipada, a pasos de la playa. La independencia de un departamento con los servicios de un hotel: piscina climatizada, SPA, desayuno en el departamento y vigilancia nocturna.</p>
+        <div class="stats">
+          <div class="stat reveal" style="--d:.25s"><strong data-count={h.resenas.promedio} data-dec="1">{nf1(h.resenas.promedio)}</strong><span>puntaje de huéspedes</span></div>
+          <div class="stat reveal" style="--d:.35s"><strong data-count={h.resenas.total}>{h.resenas.total.toLocaleString('es-AR')}</strong><span>opiniones verificadas</span></div>
+          <div class="stat reveal" style="--d:.45s"><strong data-count="4">4</strong><span>tipos de departamento</span></div>
+        </div>
+        <a class="link-arrow reveal" style="--d:.5s" href="/habitaciones">Ver los departamentos <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section section-white" id="servicios">
+    <div class="wrap">
+      <div class="services-head">
+        <div>
+          <span class="kicker reveal">Servicios incluidos</span>
+          <h2 class="title reveal" style="--d:.1s">Todo para una <span class="script">estadía tranquila</span></h2>
+        </div>
+        <a class="btn btn-primary reveal" style="--d:.2s" href="/servicios">Todos los servicios <span class="arrow">→</span></a>
+      </div>
+      <div class="services">
+        {h.beneficios.map((b, i) => (
+          <div class="service reveal" style={`--d:${(i % 4) * 0.1}s`}>
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={icons[serviceIcons[i]]} /></div>
+            <strong>{b.titulo}</strong>
+            <span>{b.texto}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="gallery" id="galeria">
+    <div class="wrap gallery-head">
+      <div>
+        <span class="kicker reveal">Recorré el complejo</span>
+        <h2 class="title reveal" style="--d:.1s">Madera, piedra y <span class="script">bosque patagónico</span></h2>
+      </div>
+      <a class="btn btn-outline reveal" style="--d:.2s" href="/galeria">Ver galería completa <span class="arrow">→</span></a>
+    </div>
+    <div class="gallery-track" id="gallery-track">
+      {galeria.map((g) => (
+        <figure class="gallery-item">
+          <img src={g.src} alt={g.cap} loading="lazy" />
+          <figcaption>{g.cap}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="section" id="promo">
+    <div class="wrap">
+      <div class="promo reveal zoom">
+        <div class="promo-inner">
+          <div class="promo-media">
+            <img src="/img/promo_gift.jpg" alt="Regalo de bienvenida" loading="lazy" />
+            <span class="promo-ribbon">Promoción vigente</span>
+          </div>
+          <div class="promo-body">
+            <span class="kicker">Solo reservando directo</span>
+            <h3>{h.promo.nombre}</h3>
+            <div class="promo-big"><strong>+1</strong><span>noche de regalo<br />reservando 4 noches o más</span></div>
+            <p class="promo-cond">{h.promo.condiciones}</p>
+            <div class="promo-actions">
+              <a class="btn btn-primary" href={engineDeep}>Ver tarifas <span class="arrow">→</span></a>
+              <a class="link-arrow" href="/promos/bonus-night">Condiciones completas <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIONES -->
+  <section class="section section-white" id="opiniones">
+    <div class="wrap reviews">
+      <div class="score-card reveal left">
+        <div class="score-num" data-count={h.resenas.promedio} data-dec="1">{nf1(h.resenas.promedio)}</div>
+        <div class="score-label">{h.resenas.etiqueta}</div>
+        <div class="score-count"><span data-count={h.resenas.total}>{h.resenas.total.toLocaleString('es-AR')}</span> opiniones de huéspedes</div>
+        {h.resenas.detalle.map(([k, v], i) => (
+          <div class="bar">
+            <div class="bar-top"><span>{k}</span><strong>{nf1(v)}</strong></div>
+            <div class="bar-track"><div class="bar-fill" data-width={v * 10} style={`--d:${0.2 + i * 0.15}s`}></div></div>
+          </div>
+        ))}
+      </div>
+      <div>
+        <span class="kicker reveal">Opiniones de nuestros huéspedes</span>
+        <div class="testimonials reveal" style="--d:.15s" id="testimonials">
+          {h.resenas.testimonios.map((t, i) => (
+            <blockquote class:list={['testimonial', { active: i === 0 }]}>
+              <span class="quote-mark">“</span>
+              <p>{t.texto}</p>
+              <footer>
+                <span class="avatar">{t.nombre.charAt(0)}</span>
+                <div><cite>{t.nombre}</cite><small>{t.origen}</small></div>
+                <span class="t-score">{nf1(t.puntaje)} / 10</span>
+              </footer>
+            </blockquote>
+          ))}
+        </div>
+        <div class="t-nav reveal" style="--d:.25s">
+          <button id="t-prev" aria-label="Opinión anterior">←</button>
+          <button id="t-next" aria-label="Opinión siguiente">→</button>
+          <span class="t-count" id="t-count">1 / {h.resenas.testimonios.length}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section class="section" id="ubicacion">
+    <div class="wrap location">
+      <div>
+        <span class="kicker reveal">Ubicación</span>
+        <h2 class="title reveal" style="--d:.1s">A pasos de la playa, <span class="script">cerca de todo</span></h2>
+        <p class="lead reveal" style="--d:.2s">{h.direccion}</p>
+        <ul class="distances">
+          {h.distancias.map(([lugar, d], i) => (
+            <li class="reveal" style={`--d:${0.1 + i * 0.08}s`}><span class="dot"></span><span>{lugar}</span><strong>{d}</strong></li>
+          ))}
+        </ul>
+      </div>
+      <div class="location-media">
+        <div class="mask reveal-mask"><img src="/img/hero.jpg" alt="Vista aérea del complejo y la bahía" loading="lazy" data-parallax="0.05" /></div>
+        <div class="pin reveal zoom" style="--d:.8s"><div class="pin-label">Origen de la Bahía</div><div class="pin-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final">
+    <div class="final-bg"><img src="/img/location.jpg" alt="" loading="lazy" data-parallax="0.12" /></div>
+    <div class="wrap">
+      <h2 class="reveal"><span class="script">Tu descanso en Villa La Angostura</span>empieza acá</h2>
+      <p class="reveal" style="--d:.15s">Elegí tus fechas y mirá la disponibilidad real. Reservando directo tenés la mejor tarifa garantizada.</p>
+      <div class="reveal" style="--d:.3s"><a class="btn btn-light" href={engineDeep}>Ver tarifas y disponibilidad <span class="arrow">→</span></a></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-logo" href="/"><img src="/img/logo.png" alt={h.nombre} width="400" height="142" /></a>
+          <p class="footer-about">Apart-hotel en Puerto Manzano, Villa La Angostura, a 50 metros de la playa Bahía Manzano.</p>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href={`tel:${h.telefono.replace(/[^\d+]/g, '')}`}>{h.telefono}</a></li>
+            <li><a href={`https://wa.me/${h.whatsapp}`} target="_blank" rel="noopener">WhatsApp {h.whatsappTexto}</a></li>
+            <li><a href={`mailto:${h.email}`}>{h.email}</a></li>
+            <li>{h.direccion}</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="/habitaciones">Habitaciones</a></li>
+            <li><a href="/servicios">Servicios</a></li>
+            <li><a href="/promociones">Promociones</a></li>
+            <li><a href="/galeria">Galería</a></li>
+            <li><a href="/contacto">Ubicación y contacto</a></li>
+            <li><a href={h.motor.checkin} target="_blank" rel="noopener">Check-in online</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Redes</h4>
+          <ul>
+            <li><a href={h.instagram} target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href={h.facebook} target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© 2026 {h.nombre}. Todos los derechos reservados.</span>
+        <span>Al utilizar este sitio web, acepta el uso de cookies.
+          <a href="https://www.origendelabahia.com.ar/cookiespolicies.php?pos=OrigendelaBahia">Cookies</a> ·
+          <a href="https://www.origendelabahia.com.ar/terms.php?pos=OrigendelaBahia">Términos</a> ·
+          <a href="https://www.origendelabahia.com.ar/policies.php?pos=OrigendelaBahia">Privacidad</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href={`https://api.whatsapp.com/send?phone=${h.whatsapp}`} target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white" width="28" height="28" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <div class="mobile-cta" id="mobile-cta">
+    <a class="btn btn-primary" href={engineDeep}>Ver tarifas <span class="arrow">→</span></a>
+  </div>
+
+  <div class="popup" id="promo-popup" aria-hidden="true">
+    <div class="popup-card" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <button class="popup-close" aria-label="Cerrar">✕</button>
+      <img src="/img/promo_gift.jpg" alt="" loading="lazy" />
+      <div class="popup-body">
+        <h3 id="popup-title">{h.promo.nombre}</h3>
+        <p>{h.promo.bajada}</p>
+        <p class="popup-cond">{h.promo.condiciones}</p>
+        <a class="btn btn-primary" href={engineDeep}>Ver tarifas <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline define:vars={{ motor: h.motor }}>
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const $ = (s, c = document) => c.querySelector(s);
+    const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+
+    // ---- Buscador: mismo flujo que la web actual de Pxsol ----
+    const form = $('#booking-form');
+    const err = $('#bf-error');
+    const pad = (n) => String(n).padStart(2, '0');
+    const fmt = (d) => `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`;
+    const iso = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    const today = new Date();
+    const tomorrow = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+    form.checkin.min = form.checkout.min = iso(today);
+    form.checkin.value = iso(today);
+    form.checkout.value = iso(tomorrow);
+    form.checkin.addEventListener('change', () => {
+      const cin = new Date(form.checkin.value + 'T12:00:00');
+      const next = new Date(cin.getTime() + 86400000);
+      form.checkout.min = iso(next);
+      if (new Date(form.checkout.value + 'T12:00:00') <= cin) form.checkout.value = iso(next);
+    });
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      err.hidden = true;
+      const cin = new Date(form.checkin.value + 'T12:00:00');
+      const cout = new Date(form.checkout.value + 'T12:00:00');
+      const nights = Math.round((cout - cin) / 86400000);
+      if (!form.checkin.value || !form.checkout.value || nights < 1) {
+        err.textContent = 'Revisá las fechas: la salida tiene que ser posterior a la llegada.';
+        err.hidden = false;
+        return;
+      }
+      const adults = parseInt(form.adults.value, 10) || 2;
+      const params = new URLSearchParams({
+        Start: fmt(cin), End: fmt(cout), Nights: String(nights),
+        ProductID: motor.productId, FromPID: motor.productId,
+        Pos: motor.pos, Lng: 'es', Currency: 'ARS',
+        GroupsForm: `1:${adults},,0`,
+        Code: form.code.value.trim(), PartyType: 'double', MaxRooms: '40',
+        Channel: '2', RateType: 'auto', Type: 'Hotel', Source: 'Widget',
+        Tag: 'www.origendelabahia.com.ar', tag: 'www.origendelabahia.com.ar',
+        FromUrl: location.origin + '/', ReturnUrl: 'NoReturn',
+        Device: matchMedia('(max-width: 860px)').matches ? 'Mobile' : 'Computer',
+        SearchID: '0', ListID: '0', MinNights: '0', MaxAgeChildrenNumber: '14',
+      });
+      const fallback = `${motor.url}?pos=${motor.pos}&checkin=${form.checkin.value}&checkout=${form.checkout.value}&cur=ARS&lng=es&ProductID=${motor.productId}`;
+      const btn = form.querySelector('button[type=submit]');
+      btn.disabled = true;
+      btn.firstChild.textContent = 'Buscando… ';
+      try {
+        const r = await fetch(motor.insertApi, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: params,
+        });
+        if (!r.ok) throw new Error(String(r.status));
+        const data = await r.json();
+        location.href = data.returnUrl || fallback;
+      } catch {
+        location.href = fallback;
+      }
+    });
+
+    // ---- Header, progreso de scroll y CTA móvil ----
+    const header = $('#header');
+    const progress = $('#progress');
+    const mobileCta = $('#mobile-cta');
+    const hero = $('.hero');
+    let ticking = false;
+    const parallax = $$('[data-parallax]');
+    const track = $('#gallery-track');
+    const gallery = $('#galeria');
+    const onScroll = () => {
+      const y = scrollY;
+      header.classList.toggle('scrolled', y > 40);
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+      mobileCta.classList.toggle('show', y > hero.offsetHeight * 0.8);
+      if (!reduce) {
+        parallax.forEach((el) => {
+          const r = el.parentElement.getBoundingClientRect();
+          if (r.bottom < 0 || r.top > innerHeight) return;
+          const offset = (r.top + r.height / 2 - innerHeight / 2) * parseFloat(el.dataset.parallax);
+          el.style.translate = `0 ${offset}px`;
+        });
+        const g = gallery.getBoundingClientRect();
+        if (g.bottom > 0 && g.top < innerHeight) {
+          const p = (innerHeight - g.top) / (innerHeight + g.height);
+          const dist = Math.max(0, track.scrollWidth - innerWidth + 48);
+          track.style.transform = `translateX(${-p * dist}px)`;
+        }
+      }
+      ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+    addEventListener('resize', onScroll);
+    onScroll();
+
+    // ---- Menú móvil ----
+    const burger = $('#burger');
+    const toggleMenu = (open) => {
+      document.body.classList.toggle('menu-open', open);
+      burger.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+    burger.addEventListener('click', () => toggleMenu(!document.body.classList.contains('menu-open')));
+    $$('#drawer a').forEach((a) => a.addEventListener('click', () => toggleMenu(false)));
+
+    // ---- Nav activo según sección ----
+    const navLinks = $$('.nav a');
+    const sectionObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navLinks.forEach((a) => { const s = $(a.getAttribute('href')); if (s) sectionObs.observe(s); });
+
+    // ---- Slideshow del hero ----
+    const slides = $$('.slide');
+    const dots = $$('#dots button');
+    let current = 0;
+    let timer;
+    const show = (i) => {
+      slides[current].classList.remove('active');
+      dots[current].classList.remove('active');
+      current = (i + slides.length) % slides.length;
+      void slides[current].offsetWidth;
+      slides[current].classList.add('active');
+      dots[current].classList.add('active');
+    };
+    const start = () => { clearInterval(timer); timer = setInterval(() => show(current + 1), 6500); };
+    dots.forEach((d, i) => d.addEventListener('click', () => { show(i); start(); }));
+    if (!reduce) start();
+
+    // ---- Contadores ----
+    const animateCount = (el) => {
+      const target = parseFloat(el.dataset.count);
+      const dec = parseInt(el.dataset.dec || '0', 10);
+      const fmtN = (n) => n.toLocaleString('es-AR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      if (reduce) { el.textContent = fmtN(target); return; }
+      const t0 = performance.now();
+      const dur = 1800;
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur);
+        el.textContent = fmtN(target * (1 - Math.pow(1 - p, 4)));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+
+    // ---- Reveals al hacer scroll ----
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        const el = en.target;
+        el.classList.add('in');
+        $$('.reveal-mask', el).forEach((m) => m.classList.add('in'));
+        $$('[data-count]', el).forEach(animateCount);
+        if (el.matches('[data-count]')) animateCount(el);
+        $$('.bar-fill', el).forEach((b) => { b.style.width = b.dataset.width + '%'; });
+        io.unobserve(el);
+      });
+    }, { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
+    $$('.reveal, .about-media, .location-media, .stat, .hero-badges').forEach((el) => io.observe(el));
+
+    // ---- Opiniones ----
+    const quotes = $$('.testimonial');
+    const tCount = $('#t-count');
+    let q = 0;
+    let qTimer;
+    const showQ = (i) => {
+      quotes[q].classList.remove('active');
+      q = (i + quotes.length) % quotes.length;
+      quotes[q].classList.add('active');
+      tCount.textContent = `${q + 1} / ${quotes.length}`;
+    };
+    const startQ = () => { clearInterval(qTimer); qTimer = setInterval(() => showQ(q + 1), 7000); };
+    $('#t-prev').addEventListener('click', () => { showQ(q - 1); startQ(); });
+    $('#t-next').addEventListener('click', () => { showQ(q + 1); startQ(); });
+    if (!reduce) startQ();
+
+    // ---- Popup de promoción: una vez por sesión, a los 10 s o al 55% del scroll ----
+    const popup = $('#promo-popup');
+    const openPopup = () => {
+      if (sessionStorage.getItem('promo-shown')) return;
+      sessionStorage.setItem('promo-shown', '1');
+      popup.classList.add('open');
+      popup.setAttribute('aria-hidden', 'false');
+    };
+    const closePopup = () => { popup.classList.remove('open'); popup.setAttribute('aria-hidden', 'true'); };
+    $('.popup-close', popup).addEventListener('click', closePopup);
+    popup.addEventListener('click', (e) => { if (e.target === popup) closePopup(); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') { closePopup(); toggleMenu(false); } });
+    if (!sessionStorage.getItem('promo-shown')) {
+      setTimeout(openPopup, 10000);
+      addEventListener('scroll', function onPopScroll() {
+        if (scrollY > (document.documentElement.scrollHeight - innerHeight) * 0.55) { openPopup(); removeEventListener('scroll', onPopScroll); }
+      }, { passive: true });
+    }
+  </script>
+</body>
+</html>

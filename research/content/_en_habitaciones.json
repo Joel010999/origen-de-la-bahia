@@ -1,0 +1,63 @@
+{
+  "title": "Rooms | Origen de la Bahía",
+  "desc": "Rooms",
+  "canonical": "https://origendelabahia.com.ar/en/habitaciones",
+  "hreflang": [
+    "en=https://origendelabahia.com.ar/en/habitaciones",
+    "pt=https://origendelabahia.com.ar/pt/habitaciones",
+    "es=https://origendelabahia.com.ar/habitaciones",
+    "x-default=https://origendelabahia.com.ar/habitaciones"
+  ],
+  "og": [
+    "og:title=Rooms",
+    "og:description=Rooms",
+    "og:url=https://origendelabahia.com.ar/en/habitaciones",
+    "og:site_name=Origen de la Bahía",
+    "og:locale=en_US",
+    "og:image=https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg",
+    "og:type=website"
+  ],
+  "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Origen de la Bahía\",\"description\":\"Aparthotel in Puerto Manzano, Villa La Angostura, with equipped apartments, heated pool and spa. Book your Patagonian getaway direct.\",\"inLanguage\":[\"es\",\"en\",\"pt\"],\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Origen de la Bahía\",\"logo\":\"https://files-p.pxsol.com/1764/company/library/user/1185822891413b85d0e17f9baa7c22e57669e59617c.png\"},\"ai:indexing\":{\"allow\":true}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Hotel\",\"url\":\"https://origendelabahia.com.ar\",\"name\":\"Origen de la Bahía\",\"description\":\"Origen de la Bahía es un apart-hotel ubicado en Puerto Manzano, Villa La Angostura, a 24 km de la península Huemul. Ofrece departamentos con terraza, cocina equipada y TV de pantalla plana, junto a piscina climatizada, SPA, gimnasio y zona de BBQ para una estadía tranquila.\",\"telephone\":\"+54 294 482-7263\",\"logo\":\"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg\",\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"Argentina\",\"addressRegion\":\"Neuquén\",\"addressLocality\":\"Villa La Angostura\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":-40.80004101318486,\"longitude\":-71.60384227390973},\"amenityFeature\":[{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Wi-Fi\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Desayuno en el departamento\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Estacionamiento gratuito\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Estacionamiento cubierto en departamentos 2 y 3 ambientes\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Vigilacia nocturna y alarma monitoreada\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Servicio de ropa blanca\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Piscina climatizad",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://origendelabahia.com.ar\",\"name\":\"Origen de la Bahía\",\"logo\":\"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg\",\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\"}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Origen de la Bahía\",\"item\":\"https://origendelabahia.com.ar/en\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Rooms\",\"item\":\"https://origendelabahia.com.ar/en/habitaciones\"}]}"
+  ],
+  "headings": [
+    "H2: ",
+    "H3: LOFT",
+    "H3: 1 bedroom apartment",
+    "H3: 2 bedroom cabin",
+    "H3: 1 bedroom duplex apartment"
+  ],
+  "forms": [
+    "date|date|Promo code|text|select-one|select-one|number|checkbox"
+  ],
+  "iframes": [],
+  "imgs": 4,
+  "links": [
+    "https://api.whatsapp.com/send?phone=5492944517196",
+    "https://www.origendelabahia.com.ar/app/",
+    "/en",
+    "/en/habitaciones",
+    "/en/servicios",
+    "/en/promociones",
+    "/en/galeria",
+    "/en/contacto",
+    "/habitaciones",
+    "/pt/habitaciones",
+    "/en/lp.html",
+    "/lp.html",
+    "//en",
+    "tel:+54 294 482-7263",
+    "tel:https://wa.me/5492944517196",
+    "mailto:reservas@origendelabahia.com.ar",
+    "https://www.instagram.com/origendelabahia/?hl=es",
+    "https://www.facebook.com/origen.delabahia.3",
+    "/cookiespolicies.php?pos=OrigendelaBahia",
+    "/terms.php?pos=OrigendelaBahia",
+    "/policies.php?pos=OrigendelaBahia",
+    "https://www.pxsol.com/"
+  ],
+  "text": "Online check-in\nLog in\nStart\nRooms\nServices\nPromotions\nGallery\nContact\nEN\n▾\nCheck-in\nDec 2\nCheck-in\nCheck-out\nDec 3\nCheck-out\nGuests\n2 adults\nSearch\nPOSLanguage\nEnglish\nEspañol\nPortuguês\nCurrency\nUSD\nEUR\nARS\nBRL\nProduct IDRedirect to booking engine\nORIGIN OF THE BAY\nOur Accommodations\nThe accommodations include a terrace, flat-screen TV, and a private bathroom with free toiletries. They also have a microwave, toaster, and kettle.\n5 fotos\nLOFT\nEscape to this cozy loft designed for two, where comfort and nature blend seamlessly. With 30 square meters of smart living space, this retreat features an elegant queen bed that invites relaxation, a Smart LCD TV to enjoy your favorite shows, and an exclusive private deck, ideal for unwinding with a cup of coffee while taking in the breathtaking partial mountain views and the serenity of Manzano Bay. Located in a tranquil setting, this loft is the perfect starting point for exploring the area's beauty, enjoying outdoor activities, and immersing yourself in the magic of Patagonia.\n2 adultos\n38 m²\nSmart TV\nBreakfast included in the rate\nWifi\nSuite bathroom\nElectric kettle\nBlackout curtains\nPool towels\nDouble glazed windows\nQueen size bed base\nElectric stove\nRefrigerator under table\nPets are not allowed\nBalcony terrace\nSafe\nFree parking\nMicrowave\nBathrobes\nCot (only upon request)\nShared grill\nModern decoration\nEquipment and conditioning for guests with reduced mobility\nHair dryer and amenities\nReading armchair\nSEE RATES\n6 fotos\n1 bedroom apartment\nDiscover the spaciousness and comfort of this exclusive apartment, larger than most in Villa La Angostura. With a welcoming and functional design, this space offers a master bedroom perfect for rest, as well as two comfortable beds in the living area, ideal for those seeking flexibility and comfort. Enjoy unique moments on the private deck, a special corner to relax outdoors, whether sipping coffee overlooking the Patagonian landscape or simply disconnecting from the world. The apartment features a flat-screen TV, perfect for entertainment after a day of exploring, and a kitchen equipped with essential utensils, so you can prepare your favorite meals in a warm and homey atmosphere. Located in an incomparable setting, this space invites you to experience the tranquility and beauty of Villa La Angostura.\n4 adultos\n4 niños\n60 m²\nSmart TV\nSuite bathroom\nFree parking\nElectric Toaster\nPool towels\nDouble glazed windows\nElectric stove\nRefrigerator under table\nPets are not allowed\nBalcony terrace\nElectric kettle\nAll the necessary amenities to make your stay an unforgettable experience\nLast generation sommier (Kingsize bed of 2 x 2mts)\nCotton bedding and towels\nBreakfast in Suite\nCentral heating and / or electrical\nMicrowave\nCot (only upon request)\nShared grill\nModern decoration\nHair dryer and amenities\nReading armchair\nElectronic safe\nSEE RATES\n9 fotos\n2 bedroom cabin\nEnjoy the warmth and privacy of this charming duplex cabin, designed to offer comfort and tranquility in a stunning natural setting. With a welcoming design, the cabin features two spacious bedrooms, ideal for restful sleep, and a flat-screen TV, perfect for relaxing after a day of adventure. The space is complemented by a private deck, a special corner to enjoy the fresh air and the beauty of the landscape, whether having a leisurely breakfast or watching the sunset. Furthermore, its independent access provides complete comfort and freedom, allowing you to enjoy a unique and uninterrupted experience. Located in a privileged setting, this cabin is the ideal retreat for those seeking to disconnect and reconnect with nature.\n5 adultos\n5 niños\n75 m²\nSmart TV\nWifi\nPrivate bathroom\nCocina con extractor\nDaily room cleaning service\nComplete Crockery\nElectric Toaster\nElectric Coffee Maker\nPool towels\nPets are not allowed\nHeladera con freezer\nGrill\nReading armchair\nElectric kettle\nSafe\nFree parking\nCentral heating and / or electrical\nPrivate bathrooms\nMicrowave\nBathrobes\nSEE RATES\n8 fotos\n1 bedroom duplex apartment\nExperience a unique stay in this spacious duplex apartment, designed to combine comfort and privacy in an exceptional setting. Upstairs, you'll find an elegant master bedroom with its own private bathroom, a perfect retreat for relaxation. Downstairs, the space expands with additional beds and a full bathroom, offering ideal versatility for families or groups. The kitchen-dining area is equipped for you to enjoy delicious meals in a warm and inviting atmosphere. The apartment also features a private deck, perfect for relaxing outdoors, and a small sitting area downstairs, ideal for moments of rest or reading. Located in a privileged setting, this duplex is the ideal choice for those seeking comfort and a connection with nature.\n2 adultos\n2 niños\nBreakfast included in the rate\nAir conditioner\nWifi\nPrivate bathroom\nTelevision\nSafe\nParking\nElectric kettle\nBalcony terrace\nPets are not allowed\nRefrigerator under table\nElectric stove\nQueen size bed base\nParking uncovered\nDouble glazed windows\nPool towels\nElectric Toaster\nComplete Crockery\nAll the necessary amenities to make your stay an unforgettable experience\nCotton bedding and towels\nBreakfast in Suite\nCentral heating and / or electrical\nPrivate bathrooms\nBreakfast\nMicrowave\nSommier Queen de 160m por 2m\nBathrobes\nCot (only upon request)\nMaster bedroom suite\nShared grill\nSommier bed (twin or king size)\nHair dryer and amenities\nAir conditioning and heating\nSEE RATES\n\nLINKS\n\nHome\n\nRooms\n\nServices\n\nPromotions\n\nGallery\n\nLocation and Contact\n\nCONTACT\n+54 294 482-7263\nWsp +54 9 294 451 7196\nreservas@origendelabahia.com.ar\n\nLos Fresnos 108, Q8407 Puerto Manzano, Neuquén, Argentina\n\nNETWORKS\n\nInstagram\n\nFacebook\n\n© 2026 Origen de la Bahía. All rights reserved.\nBy using this website, you accept the use of cookies. Cookies policy | Terms and conditions | Privacy policy\nHotel Software by "
+}

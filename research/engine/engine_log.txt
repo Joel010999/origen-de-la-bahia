@@ -1,0 +1,115 @@
+>> GET https://www.origendelabahia.com.ar/
+>> GET https://www.origendelabahia.com.ar/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+>> GET https://px-chat-widget-prod.pxsol.com/company-widget/apiKey/OrigendelaBahia?v=2026-12-01%2019%3A02%3A31
+>> GET https://api-2-web-prod.pxsol.com/api/pos/info/OrigendelaBahia
+>> GET https://www.origendelabahia.com.ar/api/internal/comments/list?product_id=3512&score=80&limit=10&page=1
+>> GET https://api-2-web-prod.pxsol.com/api/product/info/3512
+<< 204 https://px-chat-widget-prod.pxsol.com/company-widget/apiKey/OrigendelaBahia?v=2026-12-01%2019%3A02%3A31
+   
+<< 200 https://api-2-web-prod.pxsol.com/api/pos/info/OrigendelaBahia
+   {"ID":2050,"Pos":"OrigendelaBahia","CompanyPos":1764,"TeamPos":1759,"CSS":"custom-theme\/jquery-ui-1.10.3.custom.min.css","Lng":"es","Currency":"ARS","DefaultAutoCurrency":"ARS","Title":"Origen de la Bah\u00eda","Description":"","ValidTo":0,"ProductsID":"351","CorporateEmail":"origendelabahia@reservadirecto.com","Domain":"www.origendelabahia.com.ar","AlternativeDomains":"","CurrenciesList":[],"ShowTaxes":1,"BudgetTaxes":1,"Taxes":0,"URL":"https:\/\/www.origendelabahia.com.ar\/","OrderBy":"","ProductsOrder":0,"DefaultLocationText":"Argentina, Neuqu\u00e9n, Villa La Angostura","DefaultLocationID
+<< 200 https://www.origendelabahia.com.ar/api/internal/comments/list?product_id=3512&score=80&limit=10&page=1
+   {"response":1,"message":"Ok","code":200,"average":{"service":9.39,"building":9.33,"staff":9.58,"location":9.36,"clean":9.27,"price_quality":9.04,"score":"89%"},"list":{"current_page":1,"last_page":117,"total":1164,"data":[{"id":567914,"service":"10","building":"10","location":"10","clean":"10","staff":"10","price_quality":"10","spa":"0","restaurant":"0","breakfast":"0","recommendation":"0","best_txt":"NN","worst_txt":"NN","type":"Couples trip","country":"Argentina","province":"NN","name":"Lucrecia","score":"100","base":"10","wifi":"0","created_at":"2026-12-01 14:36:27"},{"id":565778,"service":
+<< 200 https://api-2-web-prod.pxsol.com/api/product/info/3512
+   {"response":1,"message":"Ok","code":200,"info":{"orden":0,"categoria":0,"lug_long":-71.5992234,"lug_lati":-40.8002222,"map_type":"SATELLITE","pais":"Argentina","provincia":"Neuqu\u00e9n","plaza":"Los Lagos","f_tipo":"ApartHotel,Lofts","tipo":"ApartHotel","web":"https:\/\/www.origendelabahia.com.ar","telefono":"+54 294 451 7196","texto_descripcion":null,"texto_oferta":"Origen de la Bahia se encuentra en Villa La Angostura, a 24 km de la pen\u00ednsula Huemul, y ofrece alojamiento con wifi gratis, zona de estar y cocina. [BR] Los alojamientos cuentan con terraza, TV de pantalla plana y ba\u00f1o
+>> GET https://ebx-public-api.pxsol.com/public/pos/info?pos=OrigendelaBahia&fields=%40engine-full
+<< 200 https://ebx-public-api.pxsol.com/public/pos/info?pos=OrigendelaBahia&fields=%40engine-full
+   {"Time":"2026-12-02 02:47:20","Cache":0,"CacheFile":"","ID":2050,"PosType":2,"URL":"https:\/\/www.origendelabahia.com.ar\/","ReturnUrl":"lp.html","Target":0,"CheckOutUrl":"owndomain","CompanyPos":1764,"TeamPos":1759,"Pos":"OrigendelaBahia","Type":"hotel.css","Framework":3,"Folder":"OrigendelaBahia","CSS":"custom-theme\/jquery-ui-1.10.3.custom.min.css","Lng":"es","Src":"es","Currency":"ARS","DefaultAutoCurrency":"ARS","Title":"Origen de la Bah\u00eda","ThemeColor":"#314874","Description":"","Phone":"+54 294 482-7263","Phone2":"","WhatsApp":"+54 9 294 451 7196","PostalCode":"","Logo":"https:\/\/
+>> POST https://web-builder-api.pxsol.com/metrics/events
+<< 204 https://web-builder-api.pxsol.com/metrics/events
+   
+>> POST https://www.origendelabahia.com.ar/cdn-cgi/rum?
+   BODY {"startTime":1796190582298,"pageloadId":"f1e1bf6a-b87d-4f65-9fcd-8e0a6f478203","eventType":1,"nt":"navigate","location":"https://www.origendelabahia.com.ar/","versions":{"fl":"2024.11.0","js":"2026.10.1","timings":2},"bi":{"be":"Blink","bev":"158","bv":"158","ov":"11"},"memory":{"totalJSHeapSize":26021943,"usedJSHeapSize":19223635,"jsHeapSizeLimit":3228303360},"firstPaint":1196,"firstContentfulPaint":1196,"timingsV2":{"nextHopProtocol":"h3","domainLookupStart":6,"domainLookupEnd":50,"connectStart":50,"connectEnd":102,"secureConnectionStart":51,"requestStart":103,"responseStart":680,"responseEnd":925,"domInteractive":1210,"domComplete":6139,"loadEventStart":6139,"loadEventEnd":6140,"finalResponseHeadersStart":680,"firstInterimResponseStart":0,"transferSize":61838,"decodedBodySize":345020},"
+======== CLICK BUSCAR (promo TESTCODE)
+>> POST https://api-1-eb.pxsol.io/search/insert
+   BODY Start=02%2F12%2F2026&End=03%2F12%2F2026&Nights=1&ProductID=3512&FromPID=3512&Pos=OrigendelaBahia&Lng=es&Currency=ARS&GroupsForm=1%3A2%2C%2C0&Code=TESTCODE&PartyType=double&MaxRooms=40&Channel=2&RateType=auto&Type=Hotel&Source=Widget&Tag=www.origendelabahia.com.ar&tag=www.origendelabahia.com.ar&FromUrl=https%3A%2F%2Fwww.origendelabahia.com.ar%2F&ReturnUrl=NoReturn&Device=Computer&SearchID=0&ListID=0&Location=&UserType=&AgreementType=&SkuID=&MinNights=0&MaxAgeChildrenNumber=14&MaxAgeBabiesNumber=
+>> GET https://www.origendelabahia.com.ar/lp.html?search=OK&pos=OrigendelaBahia&SearchID=75962065&cur=ARS&lng=es&Pid=3512&utm_source=www.origendelabahia.com.ar&tag=www.origendelabahia.com.ar
+<< 200 https://api-1-eb.pxsol.io/search/insert
+   {"Time":"2026-12-02 02:49:58","SearchID":75962065,"Response":1,"Pos":"OrigendelaBahia","Name":null,"Currency":"ARS","IP":"190.230.223.194","Lng":"es","ProductID":3512,"ListID":0,"Location":"","Tag":"www.origendelabahia.com.ar","BookingTag":0,"Email":"NN","UserID":"NN","SearchType":null,"LocationID":null,"Open":null,"nationality":null,"nationalityAlpha2":null,"taxFree":0,"latitude":false,"longitude":false,"distance_radius":false,"searchId":75962065,"returnUrl":"https:\/\/www.origendelabahia.com.ar\/lp.html?search=OK&pos=OrigendelaBahia&SearchID=75962065&cur=ARS&lng=es&Pid=3512&utm_source=www.or
+>> GET https://ebx-widget.pxsol.com/engine.es.js
+>> GET https://ebx-widget.pxsol.com/style.css
+>> GET https://ebx-config.pxsol.com/config?posId=OrigendelaBahia
+>> GET https://api-1-eb-web.pxsol.io/public/search/info?SearchID=75962065
+<< 200 https://www.origendelabahia.com.ar/lp.html?search=OK&pos=OrigendelaBahia&SearchID=75962065&cur=ARS&lng=es&Pid=3512&utm_source=www.origendelabahia.com.ar&tag=www.origendelabahia.com.ar
+    <!DOCTYPE html> <html lang="es" data-lng-origin="querystring"> <head> <link rel="preconnect" href="https://api-1-eb-web.pxsol.io" crossorigin> <link rel="preconnect" href="https://api-2-web-prod.pxsol.com" crossorigin> <link rel="preconnect" href="https://ebx-img.pxsol.com"> <link rel="preconnect" href="https://wsrv.nl"> <link rel="preload" as="image" href="https://wsrv.nl/?url=https%3A%2F%2Ffiles-p.pxsol.com%2F1764%2FPUG%2F1549797747.jpg&amp;w=560&amp;h=240&amp;fit=contain&amp;cbg=none&amp;we&amp;output=webp&amp;q=60" fetchpriority="high" data-ebx-logo> <link rel="preload" as="fetch" href
+>> GET https://ebx-widget.pxsol.com/chunks/RoomCard-QK_63hCT.js
+>> GET https://ebx-widget.pxsol.com/chunks/ratesPanelLoader-rQKM6Wb9.js
+>> GET https://ebx-widget.pxsol.com/chunks/index-VutTCmIF.js
+>> GET https://ebx-widget.pxsol.com/chunks/roomArea-DGg_FJxD.js
+>> GET https://ebx-widget.pxsol.com/chunks/clampMeasure-DRos5X3_.js
+>> GET https://ebx-widget.pxsol.com/chunks/HelpHint-B_5_Ocv7.js
+>> GET https://ebx-widget.pxsol.com/chunks/amenityIcons-CUMvkKW7.js
+>> GET https://ebx-widget.pxsol.com/chunks/mdi-HIOEM0BC.js
+>> GET https://ebx-widget.pxsol.com/chunks/rateQuote-Cm1O7WEg.js
+>> GET https://ebx-widget.pxsol.com/chunks/simpleBooking-WZlwSs0e.js
+>> GET https://ebx-widget.pxsol.com/chunks/roomsLimit-Cu-nZbS4.js
+>> GET https://ebx-public-api.pxsol.com/public/slide/photos?pos=OrigendelaBahia&slide=FotosDelEstablecimiento
+>> GET https://ebx-public-api.pxsol.com/public/product/bootstrap?id=3512&limit=10&p=0
+>> GET https://ebx-public-api.pxsol.com/public/geo/country?product=3512
+>> GET https://api-1-eb-web.pxsol.io/query/list6?search=OK&pos=OrigendelaBahia&lng=es&SearchID=75962065&ProductID=3512&Sku=1&ListID=0&Currency=ARS&Email=NN&Tag=www.origendelabahia.com.ar&Device=Computer&Channel=2&order_rooms=recommended&clear_cache=true&fields=%40engine-listing
+>> POST https://www.origendelabahia.com.ar/cdn-cgi/rum?
+   BODY {"startTime":1796190598497,"pageloadId":"57ba5b55-28c3-4da5-9c73-c0cd2b207a94","eventType":1,"nt":"navigate","location":"https://www.origendelabahia.com.ar/lp.html","referrer":"https://www.origendelabahia.com.ar/","versions":{"fl":"2024.11.0","js":"2026.10.1","timings":2},"bi":{"be":"Blink","bev":"158","bv":"158","ov":"11"},"memory":{"totalJSHeapSize":28653565,"usedJSHeapSize":24837793,"jsHeapSizeLimit":3228303360},"firstPaint":980,"firstContentfulPaint":1012,"timingsV2":{"nextHopProtocol":"h3","domainLookupStart":6,"domainLookupEnd":6,"connectStart":6,"connectEnd":6,"secureConnectionStart":6,"requestStart":7,"responseStart":373,"responseEnd":631,"domInteractive":829,"domComplete":1665,"loadEventStart":1665,"loadEventEnd":1666,"finalResponseHeadersStart":373,"firstInterimResponseStart":0,"
+<< 200 https://ebx-widget.pxsol.com/chunks/ratesPanelLoader-rQKM6Wb9.js
+   import{p as Lt,au as Kt,a as b,L as $t,iL as cr,iM as Pt,D as t,C as s,iN as Gt,A as e,iO as Jt,ay as Nr,q as v,d as a,b6 as Qt,iv as dr,iP as xr,v as Ot,i as Rt,j as i,z as H,s as w,u as k,r as n,F as ur,t as C,cr as zr,iQ as vr,e as l,aw as ke,f,g as qt,hj as Tr,n as m,ab as xe,H as ne,gt as St,h as V,iR as Br,dc as Xt,bG as Fr,az as jr,K as br,iS as It,iT as Nt,iU as Dr,bA as Ur,iV as Er,e0 as Ct,il as Wr,iW as zt,b as L,y as Je,c as Tt,iX as Yr,iY as _t,it as er,iZ as Bt,i_ as tr,i$ as rr,T as Zr,o as ar,x as mr,B as gr,k as Qe,l as or,aA as sr,ct as Kr,db as hr,bw as Gr,E as Jr,j0 as fr,a
+>> GET https://ebx-public-api.pxsol.com/public/amenities/icon_paths
+<< 200 https://ebx-public-api.pxsol.com/public/slide/photos?pos=OrigendelaBahia&slide=FotosDelEstablecimiento
+   {"Time":"2026-12-01 19:55:20","Pos":"OrigendelaBahia","Slide":"FotosDelEstablecimiento","List":[{"ID":202046,"Description":null,"Link":null,"SubTitle":null,"Target":null,"Url":"https:\/\/files-public-web.s3.us-west-2.amazonaws.com\/1764\/company\/library\/user\/11321639532beef1fa5024f2064e108267cf3211f58.jpg"},{"ID":202047,"Description":null,"Link":null,"SubTitle":null,"Target":null,"Url":"https:\/\/files-public-web.s3.us-west-2.amazonaws.com\/1764\/company\/library\/user\/21025902027047722ec793b751c9015ad631e73958f.jpg"},{"ID":202054,"Description":null,"Link":null,"SubTitle":null,"Target":nul
+<< 200 https://ebx-public-api.pxsol.com/public/geo/country?product=3512
+   {"country":"AR","hotelCountry":"AR"}
+<< 200 https://ebx-public-api.pxsol.com/public/product/bootstrap?id=3512&limit=10&p=0
+   {"info":{"Time":"2026-12-02 02:45:31","Cache":0,"CacheFile":"","ID":3512,"Logo":"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg","VoucherAdditionalContent":"","ExternalID":"","IDString":"origendelabahia","Provider":"PXSOL","CompanyID":1764,"TeamID":1759,"Src":"es","Name":"Origen de la Bahía","Order":0,"Type":"Hotel","Subtypes":"ApartHotel","TypeFilters":"ApartHotel,Lofts","Address":"Los Fresnos 108, Q8407 Puerto Manzano, Neuquén, Argentina","LocationID":410,"DatePickerStart":0,"PostalCode":"Q8407","Longitude":-71.5992234,"Latitude":-40.8002222,"MapType":"SATELLITE"
+<< 200 https://ebx-public-api.pxsol.com/public/amenities/icon_paths
+   {"account-check":"M21.1,12.5L22.5,13.91L15.97,20.5L12.5,17L13.9,15.59L15.97,17.67L21.1,12.5M10,17L13,20H3V18C3,15.79 6.58,14 11,14L12.89,14.11L10,17M11,4A4,4 0 0,1 15,8A4,4 0 0,1 11,12A4,4 0 0,1 7,8A4,4 0 0,1 11,4Z","account-clock":"M10.63,14.1C12.23,10.58 16.38,9.03 19.9,10.63C23.42,12.23 24.97,16.38 23.37,19.9C22.24,22.4 19.75,24 17,24C14.3,24 11.83,22.44 10.67,20H1V18C1.06,16.86 1.84,15.93 3.34,15.18C4.84,14.43 6.72,14.04 9,14C9.57,14 10.11,14.05 10.63,14.1V14.1M9,4C10.12,4.03 11.06,4.42 11.81,5.17C12.56,5.92 12.93,6.86 12.93,8C12.93,9.14 12.56,10.08 11.81,10.83C11.06,11.58 10.12,11.95 9,11
+>> GET https://ebx-widget.pxsol.com/chunks/PhotoCarousel-DysnGmje.js
+>> GET https://ebx-widget.pxsol.com/chunks/promoConditions-BwJhwFhG.js
+<< 200 https://api-1-eb-web.pxsol.io/public/search/info?SearchID=75962065
+   {"CacheTime":"2026-12-02 02:50:00","CacheFile":null,"Date":"2026-12-02","Time":"02:49:58","Browser":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) HeadlessChrome\/158.0.0.0 Safari\/537.36","Device":"Computer","SearchID":75962065,"FromPID":3512,"Pos":"OrigendelaBahia","Channel":null,"Start":"2026-12-02","End":"2026-12-03","Nights":1,"BookingWindow":0,"Currency":"ARS","Groups":1,"GroupsForm":"1:2,,0","Group":[{"Number":1,"Adults":2,"Childs":0,"Babies":0}],"Code":"TESTCODE","Type":"Hotel","SubType":"","ProductsID":"","ProductID":3512,"SkuID":0,"ListID":0,"Loca
+>> GET https://ebx-builder.pxsol.com/api/budget-info?SearchID=75962065&cache=0
+<< 200 https://api-1-eb-web.pxsol.io/query/list6?search=OK&pos=OrigendelaBahia&lng=es&SearchID=75962065&ProductID=3512&Sku=1&ListID=0&Currency=ARS&Email=NN&Tag=www.origendelabahia.com.ar&Device=Computer&Channel=2&order_rooms=recommended&clear_cache=true&fields=%40engine-listing
+   {"Version":6,"Time":"2026-12-02 02:50:00","SearchID":75962065,"Email":"","Pos":"OrigendelaBahia","pos_id":2050,"Currency":"ARS","Type":"Hotel","SubType":"","Lng":"es","Location":"","ListID":0,"ProductID":3512,"SkuID":0,"ShowTaxes":1,"Taxes":0,"BudgetID":0,"GroupsForm":"1:2,,0","GroupNum":1,"Missing":0,"Adults":2,"Children":0,"Babies":0,"Paxs":2,"Code":"TESTCODE","Tag":"www.origendelabahia.com.ar","ProductList":[{"Engine":7,"ProductID":3512,"Provider":"PXSOL","TeamID":1759,"CompanyID":1764,"Plan":5,"Title":"Origen de la Bah\u00eda","Url":"\/Hotel\/origendelabahia.html","Type":"Hotel","Subtypes"
+>> GET https://ebx-widget.pxsol.com/chunks/pxsolCheckout-CLZgDoW7.js
+<< 200 https://ebx-builder.pxsol.com/api/budget-info?SearchID=75962065&cache=0
+   {"Time":"2026-12-02 02:50:01","Response":0,"Error":"Budget not found","BudgetID":0,"ProductID":0,"PolicyID":0,"Groups":[]}
+>> GET https://ebx-widget.pxsol.com/chunks/packagePrice-D7rbSIPa.js
+>> GET https://ebx-widget.pxsol.com/chunks/pxsolPromos-yMCFlEMn.js
+>> GET https://ebx-widget.pxsol.com/chunks/clarityJourney-B4euvhJP.js
+>> GET https://ebx-widget.pxsol.com/chunks/translationDom-p-ev06S1.js
+>> GET https://ebx-widget.pxsol.com/chunks/analyticsTags-CfXFTHKD.js
+>> GET https://ebx-widget.pxsol.com/chunks/SeoMetadata-k-eiUhSg.js
+>> GET https://ebx-widget.pxsol.com/chunks/FloatingWidgets-uUSPEWCr.js
+>> GET https://ebx-widget.pxsol.com/chunks/PopupHost-8yR-kmnX.js
+>> GET https://ebx-widget.pxsol.com/chunks/PxsolSections-DjJ6RWOJ.js
+>> GET https://api-2-web-prod.pxsol.com/api/pug/list/3512?currency=ARS&lng=es&_ts=29936510
+>> GET https://ebx-widget.pxsol.com/chunks/checkoutFunnel-V4cA40Uk.js
+>> GET https://ebx-widget.pxsol.com/chunks/confirmationDetailsFunnel-BzG4WW9J.js
+>> GET https://ebx-widget.pxsol.com/chunks/cardFormState-B-Pztxe9.js
+>> GET https://ebx-widget.pxsol.com/chunks/seo-Icf_-1sn.js
+>> GET https://ebx-widget.pxsol.com/chunks/priceMicrodata-B3eWAJ7T.js
+>> GET https://ebx-widget.pxsol.com/chunks/chatClearance-whsC54nP.js
+>> GET https://ebx-widget.pxsol.com/chunks/index-BBYvZ8kF.js
+>> GET https://ebx-widget.pxsol.com/chunks/input-C95hdxwx.js
+>> GET https://ebx-widget.pxsol.com/chunks/popups-BpV2kpRt.js
+>> GET https://ebx-widget.pxsol.com/chunks/reviewBreakdown-BcN5GWjB.js
+>> GET https://ebx-widget.pxsol.com/chunks/SectionHeader-DRW7UCaX.js
+>> GET https://ebx-widget.pxsol.com/chunks/hotelMap-DozM_f8O.js
+>> GET https://ebx-widget.pxsol.com/chunks/slot-seqFqI_s.js
+>> GET https://ebx-widget.pxsol.com/chunks/popupsApi-47wi7RQM.js
+>> GET https://ebx-public-api.pxsol.com/public/product/services_list?id=3512
+>> GET https://ebx-public-api.pxsol.com/public/product/score?id=3512&limit=30&p=0&score=80
+>> GET https://api-2-web-prod.pxsol.com/api/popups/list/OrigendelaBahia?_ts=29936510
+>> GET https://ebx-builder.pxsol.com/api/engine-popups?pos=OrigendelaBahia
+<< 200 https://ebx-public-api.pxsol.com/public/product/services_list?id=3512
+   {"Time":"2026-12-02 02:48:38","CompanyID":3512,"List":[{"ID":14728,"Src":"es","Type":"Hotel","Label":"Wi-Fi","Orden":1,"SubType":"Hotel","OTACode":0,"Mandatory":true,"IconClass":"mdi mdi-mdi mdi-wifi","Description":""},{"ID":14727,"Src":"es","Type":"Hotel","Label":"Desayuno en el departamento","Orden":2,"SubType":"Hotel","OTACode":0,"Mandatory":true,"IconClass":"mdi mdi-mdi mdi-tea","Description":"&lt;p&gt;solo deptos dentro del complejo&lt;\/p&gt;"},{"ID":24475,"Src":"es","Type":"Hotel","Label":"Estacionamiento gratuito","Orden":3,"SubType":"Hotel","OTACode":0,"Mandatory":true,"IconClass":"md
+>> GET https://ebx-widget.pxsol.com/chunks/Footer-DZhjrvgr.js
+<< 200 https://ebx-widget.pxsol.com/chunks/popupsApi-47wi7RQM.js
+   import{hI as f,hJ as m,hK as d,as as y,hL as i,gD as w,di as S}from"../engine.es.js";import{g,h as b}from"./popups-BpV2kpRt.js";const A=6e4;function P(){return String(Math.floor(Date.now()/A))}function c(n){const r=n,t=Array.isArray(n)?n:r?.list??r?.List??[];return Array.isArray(t)?t:t&&typeof t=="object"?Object.values(t):[]}async function $(n,r=""){const[t,e]=await Promise.all([p(n),u(n,r)]);return g(t,e)}async function u(n,r=""){const t=String(n??"").trim();if(!t)return[];try{const e=r||"/ebx_api/engine-popups",s=e.includes("?")?"&":"?",a=await fetch(`${e}${s}pos=${encodeURIComponent(t)}`,{h
+<< 200 https://ebx-public-api.pxsol.com/public/product/score?id=3512&limit=30&p=0&score=80
+   {"List":[{"ID":567914,"Service":10,"Building":10,"Location":10,"Cleaning":10,"Staff":10,"PriceQuality":10,"Spa":0,"Restaurant":0,"Desayuno":0,"WiFi":0,"Recomendacion":0,"Score":100,"Items":6,"Base":10,"BestTxt":"NN","WorstTxt":"NN","Type":"Couples trip","Country":"Argentina","Province":"NN","Name":"Lucrecia","CID":12272733},{"ID":565778,"Service":10,"Building":10,"Location":10,"Cleaning":10,"Staff":10,"PriceQuality":10,"Spa":0,"Restaurant":0,"Desayuno":0,"WiFi":0,"Recomendacion":0,"Score":100,"Items":6,"Base":10,"BestTxt":"NN","WorstTxt":"NN","Type":"Couples trip","Country":"Argentina","Provin
+>> GET https://ebx-widget.pxsol.com/chunks/legalLinks-DrLWbSaN.js
+<< 200 https://api-2-web-prod.pxsol.com/api/pug/list/3512?currency=ARS&lng=es&_ts=29936510
+   [{"package_sku_id":null,"package_rateplan_id":null,"accommodation_amount":null,"package_extras":null,"package_adults":null,"package_children":null,"src":"es","pug_taxes":"FINAL","pugstaydate":"fixed","imageid":679928,"parameters":"\"{\\\"location\\\":\\\"\\\",\\\"guests\\\":\\\"\\\",\\\"duration\\\":\\\"\\\",\\\"payment\\\":\\\"\\\",\\\"flexible\\\":\\\"\\\"}\"","promo_conditions":"{\"country_filter\": {\"mode\": \"only\", \"countries\": [\"AR\"]}, \"rateplan_filter\": {\"mode\": \"only\", \"rateplans\": [1352]}, \"validity_ranges\": [{\"to\": \"2026-12-20\", \"from\": \"2026-07-13\"}]}","cta_
+<< 200 https://api-2-web-prod.pxsol.com/api/popups/list/OrigendelaBahia?_ts=29936510
+   {"response":1,"code":200,"message":"Ok","list":[{"id":65,"pos":"OrigendelaBahia","title":"T\u00edtulo de ejemplo","description":"Descripci\u00f3n de ejemplo","cta_active":1,"cta_text":"M\u00e1s Informaci\u00f3n","cta_url":"","cta_target":"_blank","cta_onclick":"","type":1,"sub_type":1,"position":"center center","time_to_pop_up":3000,"on_close":0,"show_on_pages":"[lp_desktop],[lp_mobile]","icon_class":"","image_id":135761,"lng":"es","order":999,"status":"0","css_class":"","pug_id":null,"custom_form_id":null,"created_at":"2021-04-21 11:32:12","updated_at":"2021-05-13 18:10:42","deleted_at":null,
+<< 200 https://ebx-builder.pxsol.com/api/engine-popups?pos=OrigendelaBahia
+   {"popups":[]}
+URL https://www.origendelabahia.com.ar/lp.html?search=OK&pos=OrigendelaBahia&SearchID=75962065&cur=ARS&lng=es&Pid=3512&utm_source=www.origendelabahia.com.ar&tag=www.origendelabahia.com.ar&step=1&ProductID=3512

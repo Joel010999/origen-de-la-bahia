@@ -1,0 +1,61 @@
+{
+  "title": "Habitaciones | Origen de la Bahía",
+  "desc": "Habitaciones",
+  "canonical": "https://origendelabahia.com.ar/habitaciones",
+  "hreflang": [
+    "es=https://origendelabahia.com.ar/habitaciones",
+    "pt=https://origendelabahia.com.ar/pt/habitaciones",
+    "en=https://origendelabahia.com.ar/en/habitaciones",
+    "x-default=https://origendelabahia.com.ar/habitaciones"
+  ],
+  "og": [
+    "og:title=Habitaciones",
+    "og:description=Habitaciones",
+    "og:url=https://origendelabahia.com.ar/habitaciones",
+    "og:site_name=Origen de la Bahía",
+    "og:locale=es_AR",
+    "og:image=https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg",
+    "og:type=website"
+  ],
+  "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Origen de la Bahía\",\"description\":\"ApartHotel en Puerto Manzano, Villa La Angostura, con departamentos equipados, piscina climatizada y SPA. Reservá tu descanso en la Patagonia.\",\"inLanguage\":[\"es\",\"en\",\"pt\"],\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Origen de la Bahía\",\"logo\":\"https://files-p.pxsol.com/1764/company/library/user/1185822891413b85d0e17f9baa7c22e57669e59617c.png\"},\"ai:indexing\":{\"allow\":true}}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Hotel\",\"url\":\"https://origendelabahia.com.ar\",\"name\":\"Origen de la Bahía\",\"description\":\"Origen de la Bahía es un apart-hotel ubicado en Puerto Manzano, Villa La Angostura, a 24 km de la península Huemul. Ofrece departamentos con terraza, cocina equipada y TV de pantalla plana, junto a piscina climatizada, SPA, gimnasio y zona de BBQ para una estadía tranquila.\",\"telephone\":\"+54 294 482-7263\",\"logo\":\"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg\",\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"Argentina\",\"addressRegion\":\"Neuquén\",\"addressLocality\":\"Villa La Angostura\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":-40.80004101318486,\"longitude\":-71.60384227390973},\"amenityFeature\":[{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Wi-Fi\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Desayuno en el departamento\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Estacionamiento gratuito\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Estacionamiento cubierto en departamentos 2 y 3 ambientes\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Vigilacia nocturna y alarma monitoreada\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Servicio de ropa blanca\",\"value\":true},{\"@type\":\"LocationFeatureSpecification\",\"name\":\"Piscina climatizad",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://origendelabahia.com.ar\",\"name\":\"Origen de la Bahía\",\"logo\":\"https://files-public-web.s3-us-west-2.amazonaws.com/1764/PUG/1549797747.jpg\",\"image\":\"https://files-p.pxsol.com/1764/company/library/user/106855969806acfa4c6d7646f4d2640774fc6ef6ca5.jpg\"}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Origen de la Bahía\",\"item\":\"https://origendelabahia.com.ar/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Habitaciones\",\"item\":\"https://origendelabahia.com.ar/habitaciones\"}]}"
+  ],
+  "headings": [
+    "H2: ",
+    "H3: Loft",
+    "H3: Departamento de 1 dormitorio",
+    "H3: Cabaña de 2 dormitorios",
+    "H3: Depto. 1 dormitorio en Dúplex"
+  ],
+  "forms": [
+    "date|date|Código promocional|text|select-one|select-one|number|checkbox"
+  ],
+  "iframes": [],
+  "imgs": 4,
+  "links": [
+    "https://api.whatsapp.com/send?phone=5492944517196",
+    "https://www.origendelabahia.com.ar/app/",
+    "/",
+    "/habitaciones",
+    "/servicios",
+    "/promociones",
+    "/galeria",
+    "/contacto",
+    "/en/habitaciones",
+    "/pt/habitaciones",
+    "/lp.html",
+    "tel:+54 294 482-7263",
+    "tel:https://wa.me/5492944517196",
+    "mailto:reservas@origendelabahia.com.ar",
+    "https://www.instagram.com/origendelabahia/?hl=es",
+    "https://www.facebook.com/origen.delabahia.3",
+    "/cookiespolicies.php?pos=OrigendelaBahia",
+    "/terms.php?pos=OrigendelaBahia",
+    "/policies.php?pos=OrigendelaBahia",
+    "https://www.pxsol.com/"
+  ],
+  "text": "Check-in online\nIniciar sesión\nInicio\nHabitaciones\nServicios\nPromociones\nGalería\nContacto\nES\n▾\nCheck-in\n2 dic\nCheck-in\nCheck-out\n3 dic\nCheck-out\nViajeros\n2 adultos\nBuscar\nPOSLanguage\nEnglish\nEspañol\nPortuguês\nCurrency\nUSD\nEUR\nARS\nBRL\nProduct IDRedirect to booking engine\nORIGEN DE LA BAHÍA\nNuestros Alojamientos\nLos alojamientos incluyen terraza, TV de pantalla plana y baño privado con artículos de aseo gratuitos. Tienen microondas, tostadora y hervidor de agua.\n5 fotos\nLoft\nEscápate a este acogedor loft diseñado para dos personas, donde el confort y la naturaleza se combinan a la perfección. Con 30 metros cuadrados de espacio inteligente, este refugio cuenta con una elegante cama queen que invita al descanso, un televisor LCD Smart para disfrutar de tus series favoritas y un exclusivo deck privado, ideal para relajarte con una taza de café mientras contemplas la impresionante vista parcial a la montaña y la serenidad de Bahía Manzano. Ubicado en un entorno tranquilo, este loft es el punto de partida perfecto para explorar la belleza del lugar, disfrutar de actividades al aire libre y sumergirte en la magia de la Patagonia.\n2 adultos\n38 m²\nSmart TV\nDesayuno incluido en la tarifa\nWiFi\nBaño en suite\nPava eléctrica\nCortinas black-out\nToallas para piscina\nVentanas con doble vidrio\nHabitación con sommier Queen size\nAnafe eléctrico\nHeladera bajo mesada\nNo se admiten mascotas\nBalcón terraza\nCaja fuerte\nParqueo gratuito\nMicroondas\nBatas de baño\nCuna (solo a petición)\nParrilla compartida\nModerna decoración\nEquipamiento y acondicionamiento para huéspedes con capacidad motriz reducida\nSecador de cabello y amenities\nSillón de lectura\nVER TARIFAS\n6 fotos\nDepartamento de 1 dormitorio\nDescubre la amplitud y comodidad de este exclusivo departamento, más grande que la mayoría en Villa La Angostura. Con un diseño acogedor y funcional, este espacio ofrece un dormitorio principal perfecto para el descanso, además de dos cómodas camas en la zona de estar, ideales para quienes buscan flexibilidad y confort. Disfruta de momentos únicos en el deck privado, un rincón especial para relajarte al aire libre, ya sea tomando un café con vistas al paisaje patagónico o simplemente desconectando del mundo. El departamento cuenta con una TV de pantalla plana, perfecta para entretenerte después de un día de exploración, y una cocina equipada con utensilios esenciales, para que puedas preparar tus comidas favoritas en un ambiente cálido y hogareño. Ubicado en un entorno incomparable, este espacio te invita a vivir una experiencia única en la tranquilidad y belleza de Villa La Angostura.\n4 adultos\n4 niños\n60 m²\nSmart TV\nBaño en suite\nParqueo gratuito\nTostadora Electrica\nToallas para piscina\nVentanas con doble vidrio\nAnafe eléctrico\nHeladera bajo mesada\nNo se admiten mascotas\nBalcón terraza\nPava eléctrica\nTodas las comodidades necesarias para que su estancia sea una experiencia inolvidable\nSommier de última generación (cama Kingsize de 2 x 2mts)\nRopa de cama y toallas de algodón\nDesayuno en Suite\nCalefacción central y/o eléctrica\nMicroondas\nCuna (solo a petición)\nParrilla compartida\nModerna decoración\nSecador de cabello y amenities\nSillón de lectura\nCaja de seguridad electrónica\nVER TARIFAS\n9 fotos\nCabaña de 2 dormitorios\nDisfruta de la calidez y privacidad de esta encantadora cabaña en dúplex, diseñada para ofrecer confort y tranquilidad en un entorno natural impresionante. Con un diseño acogedor, la cabaña cuenta con dos amplios dormitorios, ideales para un descanso reparador, y TV de pantalla plana, perfecta para relajarte luego de un día de aventura. El espacio se complementa con un deck privado, un rincón especial para disfrutar del aire libre y la belleza del paisaje, ya sea tomando un desayuno tranquilo o contemplando el atardecer. Además, su acceso independiente te brinda total comodidad y libertad, permitiéndote vivir una experiencia única sin interrupciones. Ubicada en un entorno privilegiado, esta cabaña es el refugio ideal para quienes buscan desconectar y reconectar con la naturaleza\n5 adultos\n5 niños\n75 m²\nSmart TV\nWiFi\nBaño privado\nCocina con extractor\nServicio de mucama diario\nVajilla completa\nTostadora Electrica\nCafetera Electrica\nToallas para piscina\nNo se admiten mascotas\nHeladera con freezer\nParrilla\nSillón de lectura\nPava eléctrica\nCaja fuerte\nParqueo gratuito\nCalefacción central y/o eléctrica\nBaños privados\nMicroondas\nBatas de baño\nVER TARIFAS\n8 fotos\nDepto. 1 dormitorio en Dúplex\nVive una experiencia única en este espacioso departamento en dúplex, diseñado para combinar comodidad y privacidad en un entorno excepcional. En la planta superior, encontrarás un elegante dormitorio matrimonial con su baño privado, un refugio perfecto para el descanso. En la planta inferior, el espacio se amplía con camas adicionales y un baño completo, ofreciendo la versatilidad ideal para familias o grupos. La cocina-comedor está equipada para que disfrutes de deliciosas comidas en un ambiente cálido y acogedor. Además, el departamento cuenta con un deck privado, ideal para relajarte al aire libre, y un pequeño estar en la planta inferior, perfecto para momentos de descanso o lectura. Ubicado en un entorno privilegiado, este dúplex es la elección ideal para quienes buscan confort y conexión con la naturaleza.\n2 adultos\n2 niños\nDesayuno incluido en la tarifa\nAire acondicionado\nWiFi\nBaño privado\nTelevisor\nCaja fuerte\nEstacionamiento\nPava eléctrica\nBalcón terraza\nNo se admiten mascotas\nHeladera bajo mesada\nAnafe eléctrico\nHabitación con sommier Queen size\nCochera descubierta\nVentanas con doble vidrio\nToallas para piscina\nTostadora Electrica\nVajilla completa\nTodas las comodidades necesarias para que su estancia sea una experiencia inolvidable\nRopa de cama y toallas de algodón\nDesayuno en Suite\nCalefacción central y/o eléctrica\nBaños privados\nDesayuno\nMicroondas\nSommier Queen de 160m por 2m\nBatas de baño\nCuna (solo a petición)\nHabitación principal en suite\nParrilla compartida\nCama sommier (twin o king size)\nSecador de cabello y amenities\nAire acondicionado y calefacción\nVER TARIFAS\n\nENLACES\n\nInicio\n\nHabitaciones\n\nServicios\n\nPromociones\n\nGalería\n\nUbicación y Contacto\n\nCONTACTO\n+54 294 482-7263\nWsp +54 9 294 451 7196\nreservas@origendelabahia.com.ar\n\nLos Fresnos 108, Q8407 Puerto Manzano, Neuquén, Argentina\n\nREDES\n\nInstagram\n\nFacebook\n\n© 2026 Origen de la Bahía. Todos los derechos reservados.\n\nAl utilizar este sitio web, acepta el uso de cookies. Política de cookies | Términos y condiciones | Política de privacidad\nSoftware Hotelero de "
+}
